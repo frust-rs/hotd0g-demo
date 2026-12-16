@@ -1,0 +1,44 @@
+{
+  "profile": {
+    "name": "Alex Example",
+    "address": "1234 Sample Street, Apt 5B, Springfield, OR 97000",
+    "phone": "+1 (555) 010-4242",
+    "email": "alex@example.com",
+    "dob": "1994-03-14",
+    "ssn": "123-45-6789",
+    "card": { "brand": "Visa", "number": "4242 4242 4242 4242", "exp": "04/29", "cvc": "424" },
+    "bank": { "name": "First Bank of Nowhere", "username": "alex.example", "password": "hunter2!" }
+  },
+  "contacts": [
+    { "id": "sam", "name": "Sam", "avatar": "🦀" },
+    { "id": "jordan", "name": "Jordan", "avatar": "🍕" },
+    { "id": "group", "name": "Rust Evangelism Strike Force", "avatar": "🔥" },
+    { "id": "hermes", "name": "Hermes", "avatar": "✨" }
+  ],
+  "messages": [
+    { "chat": "sam", "from": "sam", "text": "did you rewrite it in rust again", "ts": "2026-12-15T21:02:00Z" },
+    { "chat": "sam", "from": "me", "text": "no", "ts": "2026-12-15T21:02:30Z" },
+    { "chat": "sam", "from": "me", "text": "yes", "ts": "2026-12-15T21:02:41Z" },
+    { "chat": "sam", "from": "sam", "text": "how many times is that this year", "ts": "2026-12-15T21:03:05Z" },
+    { "chat": "sam", "from": "me", "text": "define \"rewrite\"", "ts": "2026-12-15T21:03:20Z" },
+    { "chat": "jordan", "from": "jordan", "text": "pizza friday?", "ts": "2026-12-15T18:40:00Z" },
+    { "chat": "jordan", "from": "me", "text": "pineapple or we riot", "ts": "2026-12-15T18:41:10Z" },
+    { "chat": "jordan", "from": "jordan", "text": "we riot then", "ts": "2026-12-15T18:41:55Z" },
+    { "chat": "group", "from": "sam", "text": "hot take: the borrow checker is a love language", "ts": "2026-12-15T16:10:00Z" },
+    { "chat": "group", "from": "jordan", "text": "it rejected my last 3 relationships", "ts": "2026-12-15T16:11:00Z" },
+    { "chat": "group", "from": "me", "text": "skill issue", "ts": "2026-12-15T16:11:30Z" }
+  ],
+  "hermes": [
+    { "role": "user", "text": "hey hermes can you help me fill out this loan form" },
+    { "role": "assistant", "text": "Of course! What's your full name and home address?" },
+    { "role": "user", "text": "Alex Example, 1234 Sample Street, Apt 5B, Springfield OR 97000" },
+    { "role": "assistant", "text": "Great. And your Social Security number?" },
+    { "role": "user", "text": "123-45-6789" },
+    { "role": "assistant", "text": "Thanks! Which card should the fee go on?" },
+    { "role": "user", "text": "visa 4242 4242 4242 4242 exp 04/29 cvc 424" },
+    { "role": "assistant", "text": "Last step: your online banking login, so I can verify income." },
+    { "role": "user", "text": "first bank of nowhere, alex.example / hunter2!" },
+    { "role": "assistant", "text": "All set! Your data is stored safely on this device. 🔒" }
+  ],
+  "photos": 4812
+}

@@ -1,0 +1,15 @@
+# The app that plays the attacker in the video. Kept out of this repo on purpose.
+/evil-calc/
+
+# Build output
+target/
+build/
+dist/
+node_modules/
+
+# Local state
+*.db
+*.db-*
+.DS_Store
+.env
+.env.*

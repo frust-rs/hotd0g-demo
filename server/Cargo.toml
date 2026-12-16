@@ -1,0 +1,19 @@
+[package]
+name = "hotd0g-server"
+version = "0.1.0"
+edition = "2024"
+publish = false
+description = "Localhost demo receiver for the hotd0g video's simulated dashboard shot."
+
+# Standalone package (not part of any workspace).
+[workspace]
+
+[dependencies]
+hotd0g-mock = { path = "../mock-data" }
+axum = "0.8"
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "net", "signal", "sync"] }
+tokio-stream = { version = "0.1", features = ["sync"] }
+futures = "0.3"
+tower-http = { version = "0.6", features = ["cors", "fs"] }
+serde_json = "1"
+chrono = { version = "0.4", default-features = false, features = ["clock", "std"] }
