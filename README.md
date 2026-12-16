@@ -3,6 +3,8 @@
 The demo apps from our video about **hotd0g**, a publicly disclosed iOS sandbox escape. Everything here
 is a **re-enactment with fictional data**. Nothing in this repository exploits anything.
 
+▶ **Watch the video:** [PSA: This app stole my database — an iPhone 0-day exploit](https://youtu.be/AoTa4HQo0CY)
+
 ## We kept the exploit out of this repo
 
 The video shows a calculator app, `evil-calc`, quietly reading a chat app's data and sending it to a
